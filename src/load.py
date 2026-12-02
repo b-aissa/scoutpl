@@ -18,6 +18,8 @@ GW_COLS = [
     "goals_scored", "assists", "clean_sheets", "goals_conceded", "saves",
     "penalties_saved", "influence", "creativity", "threat", "ict_index",
     "bonus", "bps", "yellow_cards", "red_cards", "own_goals",
+    # match result, used for the team's form
+    "fixture", "was_home", "team_h_score", "team_a_score",
 ]
 
 
